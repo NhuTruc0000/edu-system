@@ -1,0 +1,15 @@
+{
+  "dependencies": {
+    "@nextui-org/avatar": "^2.2.6",
+    "@nextui-org/system": "^2.4.6",
+    "@tailwindcss/postcss": "^4.1.12",
+    "next": "^15.4.6",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  }
+}
